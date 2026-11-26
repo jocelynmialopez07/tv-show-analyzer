@@ -5,6 +5,7 @@
     ],
     "java.project.outputPath": "bin",
     "java.project.referencedLibraries": [
-        "lib/**/*.jar"
+        "lib/**/*.jar",
+        "/Users/mialopez/CS1720/WeatherDemo/lib/json-20260814.jar"
     ]
 }
